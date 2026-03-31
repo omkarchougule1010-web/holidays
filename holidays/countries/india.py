@@ -222,12 +222,15 @@ class India(
 
         # Ashura.
         self._add_ashura_day(tr("Muharram"))
+        self._set_category("Muharram", "Religious")
 
         # Prophet's Birthday.
         self._add_mawlid_day(tr("Milad-un-Nabi"))
+        self._set_category("Milad-un-Nabi", "Religious")
 
         # Eid al-Fitr.
         self._add_eid_al_fitr_day(tr("Id-ul-Fitr"))
+        self._set_category("Id-ul-Fitr", "Religious")
 
         # Eid al-Adha.
         self._add_eid_al_adha_day(tr("Bakrid"))
